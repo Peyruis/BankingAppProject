@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="489.0" prefWidth="555.0" stylesheets="@CSS/transfer_styles.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controllers.TransfersController">
+    <top>
+        <VBox alignment="CENTER" prefHeight="0.0" prefWidth="500.0" spacing="10.0" styleClass="header" BorderPane.alignment="CENTER">
+            <children>
+                <Label styleClass="title-label" text="BankingApp - Transferencia">
+                    <font>
+                        <Font size="24.0" />
+                    </font>
+                </Label>
+                <Label styleClass="subtitle-label" text="Realiza tu transferencia de forma segura" />
+            </children>
+            <padding>
+                <Insets bottom="10.0" left="20.0" right="20.0" top="20.0" />
+            </padding>
+        </VBox>
+    </top>
+    <center>
+        <VBox alignment="TOP_CENTER" prefHeight="407.0" prefWidth="703.0" spacing="20.0" styleClass="main-content" BorderPane.alignment="CENTER">
+            <children>
+
+      
+                      <VBox spacing="5.0" styleClass="input-container">
+                    <children>
+                        <Label styleClass="input-label" text="Cuenta de origen:" />
+                        <TextField fx:id="txtCuentaOrigen" promptText="Ingresa el número de cuenta" styleClass="input-field" />
+                    </children>
+                </VBox>
+
+      
+                      <VBox spacing="5.0" styleClass="input-container">
+                    <children>
+                        <Label styleClass="input-label" text="Cuenta de destino:" />
+                        <TextField fx:id="txtCuentaDestino" promptText="Ingresa el número de cuenta del destinatario" styleClass="input-field" />
+                    </children>
+                </VBox>
+
+                      <!-- Monto -->
+                <VBox spacing="5.0" styleClass="input-container">
+                    <children>
+                        <Label styleClass="input-label" text="Monto a transferir:" />
+                        <TextField fx:id="txtAmount" promptText="0.00" styleClass="input-field" />
+                    </children>
+                </VBox>
+
+                      <Separator prefHeight="138.0" prefWidth="440.0" styleClass="separator" />
+
+                      <!-- Botones -->
+                <HBox alignment="CENTER" prefHeight="122.0" prefWidth="602.0" spacing="20.0" styleClass="button-container">
+                    <children>
+                        <Button fx:id="transferirButton" mnemonicParsing="false" onAction="#btnTransferir" styleClass="transfer-button" text="TRANSFERIR" />
+                        <Button fx:id="limpiarButton" mnemonicParsing="false" onAction="#btnClear" styleClass="clear-button" text="LIMPIAR" />
+                  <Button minHeight="16.0" mnemonicParsing="false" onAction="#btnDashboard" prefHeight="16.0" prefWidth="84.0" text="Volver al Menu" />
+                    </children>
+                </HBox>
+            </children>
+            <padding>
+                <Insets bottom="30.0" left="40.0" right="40.0" top="30.0" />
+            </padding>
+        </VBox>
+    </center>
+    <bottom>
+        <VBox alignment="CENTER" prefHeight="0.0" prefWidth="500.0" styleClass="footer" BorderPane.alignment="CENTER">
+            <children>
+                <Label styleClass="footer-label" text="© 2024 BankingApp - Todos los derechos reservados" />
+            </children>
+        </VBox>
+    </bottom>
+</BorderPane>

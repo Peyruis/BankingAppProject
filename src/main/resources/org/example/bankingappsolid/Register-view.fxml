@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane prefHeight="807.0" prefWidth="904.0" stylesheets="@CSS/register_styles.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controllers.RegisterController">
+   <children>
+      <VBox alignment="CENTER" prefHeight="610.0" prefWidth="904.0">
+         <children>
+            <Pane prefHeight="276.0" prefWidth="600.0" styleClass="pane-top">
+               <children>
+                  <Label layoutX="339.0" layoutY="61.0" prefHeight="58.0" prefWidth="226.0" styleClass="label-title" text="REGISTER" />
+               </children>
+            </Pane>
+            <Pane prefHeight="487.0" prefWidth="600.0" styleClass="pane-mid">
+               <children>
+                   <GridPane layoutX="210.0" layoutY="14.0" prefHeight="383.0" prefWidth="484.0" styleClass="form-grid" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1">
+                       <columnConstraints>
+                           <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="120.0" />
+                           <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="250.0" />
+                       </columnConstraints>
+                       <rowConstraints>
+                           <RowConstraints minHeight="10.0" prefHeight="40.0" vgrow="SOMETIMES" />
+                           <RowConstraints minHeight="10.0" prefHeight="40.0" vgrow="SOMETIMES" />
+                           <RowConstraints minHeight="10.0" prefHeight="40.0" vgrow="SOMETIMES" />
+                           <RowConstraints minHeight="10.0" prefHeight="40.0" vgrow="SOMETIMES" />
+                           <RowConstraints minHeight="10.0" prefHeight="40.0" vgrow="SOMETIMES" />
+                           <RowConstraints minHeight="10.0" prefHeight="40.0" vgrow="SOMETIMES" />
+                           <RowConstraints minHeight="10.0" prefHeight="40.0" vgrow="SOMETIMES" />
+                           <RowConstraints minHeight="10.0" prefHeight="40.0" vgrow="SOMETIMES" />
+                       </rowConstraints>
+
+                       <children>
+                           <!-- Labels con estilo -->
+                           <Label styleClass="form-label" text="Username" />
+                           <Label styleClass="form-label" text="Password" GridPane.rowIndex="1" />
+                           <Label styleClass="form-label" text="Confirm Password" GridPane.rowIndex="2" />
+                           <Label styleClass="form-label" text="Full name" GridPane.rowIndex="3" />
+                           <Label styleClass="form-label" text="Email" GridPane.rowIndex="4" />
+                           <Label styleClass="form-label" text="DNI" GridPane.rowIndex="5" />
+                           <Label styleClass="form-label" text="Phone" GridPane.rowIndex="6" />
+                           <Label styleClass="form-label" text="Date birthday" GridPane.rowIndex="7" />
+
+                           <!-- Campos de texto con estilo -->
+                           <TextField fx:id="txtUsername" styleClass="form-field" GridPane.columnIndex="1" />
+                           <PasswordField fx:id="txtPassword" styleClass="form-field" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+                           <PasswordField fx:id="txtPasswordConfirm" styleClass="form-field" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+                           <TextField fx:id="txtFullName" styleClass="form-field" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+                           <TextField fx:id="txtEmail" prefHeight="35.0" prefWidth="230.0" styleClass="form-field" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+                           <TextField fx:id="txtDni" prefHeight="35.0" prefWidth="230.0" styleClass="form-field" GridPane.columnIndex="1" GridPane.rowIndex="5" />
+                           <TextField fx:id="txtPhoneNumber" prefHeight="35.0" prefWidth="230.0" styleClass="form-field" GridPane.columnIndex="1" GridPane.rowIndex="6" />
+                           <DatePicker fx:id="dateBirthdayUser" prefHeight="38.0" prefWidth="285.0" styleClass="form-datepicker" GridPane.columnIndex="1" GridPane.rowIndex="7" />
+                       </children>
+                   </GridPane>
+               </children>
+            </Pane>
+         </children>
+      </VBox>
+      <GridPane layoutX="273.0" layoutY="666.0" prefHeight="94.0" prefWidth="357.0">
+        <columnConstraints>
+          <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+          <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+        </columnConstraints>
+        <rowConstraints>
+          <RowConstraints maxHeight="63.0" minHeight="10.0" prefHeight="63.0" vgrow="SOMETIMES" />
+          <RowConstraints maxHeight="25.0" minHeight="0.0" prefHeight="19.0" vgrow="SOMETIMES" />
+          <RowConstraints maxHeight="25.0" minHeight="10.0" prefHeight="12.0" vgrow="SOMETIMES" />
+        </rowConstraints>
+         <children>
+            <Button mnemonicParsing="false" onAction="#btnRegister" prefHeight="42.0" prefWidth="139.0" text="Registrar" />
+            <Button mnemonicParsing="false" onAction="#btnVolverLogin" prefHeight="42.0" prefWidth="159.0" text="Volver al login" GridPane.columnIndex="1" />
+         </children>
+      </GridPane>
+   </children>
+</AnchorPane>

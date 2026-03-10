@@ -1,0 +1,198 @@
+
+
+.root {
+    -fx-background-color: #2b2738;
+
+}
+
+
+
+
+.pane-top {
+    -fx-background-color :  #2b2738;
+    -fx-background-radius: 10px;
+}
+
+
+
+.pane-mid {
+
+
+
+    -fx-background-color :  #2b2738;
+    -fx-background-radius: 10px;
+    -fx-border-radius : 10px;
+    -fx-border-width : 2.5px;
+    -fx-border-color : #2f2b3f;
+
+}
+
+
+.pane-bottom {
+    -fx-background-color : #000;
+    -fx-background-radius: 10px;
+    -fx-border-radius : 10px;
+    -fx-border-width : 2.5px;
+    -fx-border-color : #42ff68;
+
+}
+
+
+.label-title {
+
+    -fx-text-fill : #ccc;
+    -fx-font-weight : 700;
+    -fx-font-size : 48px;
+
+}
+
+/* Estilo general del formulario */
+.form-grid {
+    -fx-background-color: #1e1e2f;
+    -fx-padding: 25px;
+    -fx-hgap: 15px;
+    -fx-vgap: 10px;
+    -fx-background-radius: 15px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.5), 20, 0, 0, 5);
+}
+
+/* Estilo para las etiquetas */
+.form-label {
+    -fx-text-fill: #b8b8d4;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-font-family: 'Segoe UI', Arial, sans-serif;
+    -fx-alignment: center-right;
+    -fx-padding: 0 10px 0 0;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 1, 0, 0, 1);
+}
+
+/* Estilo base para campos de texto y password */
+.form-field {
+    -fx-background-color: #2a2a3a;
+    -fx-border-color: #3a3a4a;
+    -fx-border-width: 2px;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 14px;
+    -fx-padding: 8px 12px;
+    -fx-prompt-text-fill: #8888a0;
+    -fx-effect: innershadow(gaussian, rgba(0,0,0,0.3), 3, 0, 0, 1);
+}
+
+/* Estado hover para campos de texto */
+.form-field:hover {
+    -fx-background-color: #2f2f42;
+    -fx-border-color: #5a5a7a;
+    -fx-cursor: text;
+}
+
+/* Estado focused para campos de texto */
+.form-field:focused {
+    -fx-background-color: #2a2a3a;
+    -fx-border-color: #7a7aff;
+    -fx-border-width: 2px;
+    -fx-effect: dropshadow(gaussian, rgba(100,100,255,0.3), 10, 0, 0, 0);
+}
+
+/* Estilo específico para DatePicker */
+.form-datepicker {
+    -fx-background-color: #2a2a3a;
+    -fx-border-color: #3a3a4a;
+    -fx-border-width: 2px;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+}
+
+.form-datepicker > .text-field {
+    -fx-background-color: transparent;
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 14px;
+    -fx-padding: 8px 0 8px 12px;
+}
+
+.form-datepicker > .arrow-button {
+    -fx-background-color: #3a3a4a;
+    -fx-background-radius: 0 8px 8px 0;
+    -fx-padding: 0 10px;
+}
+
+.form-datepicker > .arrow-button > .arrow {
+    -fx-background-color: #b8b8d4;
+}
+
+.form-datepicker:hover {
+    -fx-border-color: #5a5a7a;
+}
+
+.form-datepicker:focused {
+    -fx-border-color: #7a7aff;
+}
+
+/* Estilo para el popup del DatePicker */
+.date-picker-popup {
+    -fx-background-color: #2a2a3a;
+    -fx-border-color: #3a3a4a;
+}
+
+.date-picker-popup > .month-year-pane {
+    -fx-background-color: #1e1e2f;
+    -fx-text-fill: #ffffff;
+}
+
+.date-picker-popup > .calendar-grid {
+    -fx-background-color: #2a2a3a;
+}
+
+/* Estilo para campos requeridos (puedes agregar esta clase dinámicamente) */
+.form-field:required,
+.form-datepicker:required {
+    -fx-border-color: #5a5a7a;
+}
+
+/* Estilo para campos inválidos (para validación) */
+.form-field:invalid,
+.form-datepicker:invalid {
+    -fx-border-color: #ff6b6b;
+}
+
+.form-field:invalid:focused,
+.form-datepicker:invalid:focused {
+    -fx-border-color: #ff4444;
+    -fx-effect: dropshadow(gaussian, rgba(255,68,68,0.3), 10, 0, 0, 0);
+}
+
+/* Animaciones suaves */
+.form-field,
+.form-datepicker {
+    -fx-transition: all 0.3s ease;
+}
+
+/* Estilo para scrollbars si son necesarias */
+.scroll-bar {
+    -fx-background-color: #1e1e2f;
+}
+
+.scroll-bar > .thumb {
+    -fx-background-color: #3a3a4a;
+    -fx-background-radius: 5px;
+}
+
+.scroll-bar > .thumb:hover {
+    -fx-background-color: #5a5a7a;
+}
+
+
+
+.button {
+    -fx-background-color: #6f61d8;
+    -fx-background-radius: 12;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-padding: 12 20;
+    -fx-cursor: hand;
+}
+
+

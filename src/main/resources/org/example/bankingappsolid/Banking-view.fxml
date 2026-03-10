@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="838.0" prefWidth="477.0" stylesheets="@CSS/banking_styles.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controllers.BankingController">
+   <children>
+      <VBox alignment="TOP_CENTER" layoutX="20.0" layoutY="20.0" prefHeight="459.0" prefWidth="359.0" spacing="20.0" styleClass="main-container" AnchorPane.bottomAnchor="21.0" AnchorPane.leftAnchor="20.0" AnchorPane.rightAnchor="21.0" AnchorPane.topAnchor="20.0">
+         <children>
+
+            <Label prefHeight="27.0" prefWidth="177.0" styleClass="header-label" text="Banco Virtual">
+               <font>
+                  <Font name="System Bold" size="24.0" />
+               </font>
+            </Label>
+
+
+            <VBox spacing="10.0" styleClass="account-card">
+               <children>
+                  <Label fx:id="lblName" prefHeight="19.0" prefWidth="356.0" styleClass="account-holder" text="Titular: Juan Pérez" />
+                  <TextField fx:id="txtAccountBank" prefHeight="28.0" prefWidth="294.0" />
+                  <Button mnemonicParsing="false" onAction="#btnApplyAccount" prefHeight="22.0" prefWidth="127.0" text="Aplicar Cuenta" />
+                  <Label fx:id="lblNumAccount" prefHeight="19.0" prefWidth="357.0" styleClass="account-number" text="Cuenta: **** 1234" />
+                  <HBox fx:id="" alignment="CENTER" spacing="10.0">
+                     <children>
+                        <Label fx:id="lblBalance" prefHeight="18.0" prefWidth="315.0" styleClass="balance-label" text="Saldo Disponible:" />
+                        <Label styleClass="balance-amount" text="" />
+                     </children>
+                  </HBox>
+               </children>
+            </VBox>
+
+
+            <VBox prefHeight="196.0" prefWidth="408.0" spacing="10.0" styleClass="operation-card">
+               <children>
+                  <Label styleClass="operation-title" text="Depositar">
+                     <font>
+                        <Font name="System Bold" size="16.0" />
+                     </font>
+                  </Label>
+                  <HBox alignment="CENTER_LEFT" spacing="10.0">
+                     <children>
+                        <Label styleClass="currency-label" text="" />
+                        <TextField fx:id="txtAmountDeposit" promptText="Monto a depositar" styleClass="amount-field" />
+                     </children>
+                  </HBox>
+                  <Button mnemonicParsing="false" onAction="#btnDeposit" prefHeight="52.0" prefWidth="200.0" styleClass="deposit-button" text="Realizar Depósito" textFill="WHITE" />
+               </children>
+            </VBox>
+
+
+            <VBox spacing="10.0" styleClass="operation-card">
+               <children>
+                  <Label styleClass="operation-title" text="Retirar">
+                     <font>
+                        <Font name="System Bold" size="16.0" />
+                     </font>
+                  </Label>
+                  <HBox alignment="CENTER_LEFT" spacing="10.0">
+                     <children>
+                        <Label styleClass="currency-label" text="" />
+                        <TextField fx:id="txtAmountRetirar" promptText="Monto a retirar" styleClass="amount-field" />
+                     </children>
+                  </HBox>
+                  <Button minWidth="128.0" mnemonicParsing="false" onAction="#btnWithdraw" prefHeight="22.0" prefWidth="128.0" styleClass="withdraw-button" text="Realizar Retiro" />
+               </children>
+            </VBox>
+            <Button mnemonicParsing="false" onAction="#btnDashboard" prefHeight="49.0" prefWidth="167.0" text="Volver al menu" />
+         </children>
+      </VBox>
+   </children>
+</AnchorPane>

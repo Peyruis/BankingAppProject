@@ -1,0 +1,217 @@
+
+:root {
+    -color-primario: #6d5dfc;
+    -color-secundario: #43bccd;
+    -color-acento: #ff6b8b;
+    -color-neutral: #2d3047;
+    -color-fondo: #f8f9fa;
+    -color-texto: #333333;
+    -color-borde: #e0e0e0;
+    -color-fila-hover: rgba(109, 93, 252, 0.05);
+    -color-fila-seleccionada: rgba(109, 93, 252, 0.1);
+}
+
+
+
+
+.vbox-contenedor {
+    -fx-background-color: linear-gradient(to bottom right, #ffffff, #f0f2f5);
+    -fx-background-radius: 20;
+    -fx-border-radius: 20;
+    -fx-border-color: #e0e0e0;
+    -fx-border-width: 1.5;
+    -fx-effect: dropshadow(three-pass-box, rgba(109, 93, 252, 0.1), 15, 0, 0, 8);
+    -fx-padding: 30;
+    -fx-spacing: 18;
+    -fx-alignment: top-center;
+}
+
+.vbox-contenedor {
+
+    -fx-background-color: linear-gradient(to bottom right, #2d3047, #1a1c2d);
+    -fx-border-color: #3a3c5d;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.3), 20, 0, 0, 10);
+}
+
+
+.label-titulo {
+    -fx-font-family: 'Montserrat', 'Segoe UI', sans-serif;
+    -fx-font-size: 26px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #2d3047;
+    -fx-padding: 0 0 15 0;
+    -fx-alignment: center;
+    -fx-effect: dropshadow(gaussian, rgba(255, 255, 255, 0.9), 0, 0, 0, 1);
+    -fx-border-color: linear-gradient(to right, transparent, #6d5dfc, transparent);
+    -fx-border-width: 0 0 3 0;
+    -fx-pref-width: 300;
+}
+
+.label-titulo {
+    -fx-text-fill: #ffffff;
+    -fx-border-color: linear-gradient(to right, transparent, #43bccd, transparent);
+}
+
+.button {
+    -fx-font-family: 'Inter', 'Segoe UI', sans-serif;
+    -fx-font-size: 12px;
+    -fx-font-weight: 600;
+    -fx-text-fill: white;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-cursor: hand;
+    -fx-padding: 14 28;
+    -fx-pref-width: 240;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.08), 6, 0, 0, 3);
+    -fx-transition: all 0.2s ease;
+    -fx-border-width: 0;
+    -fx-background-insets: 0;
+}
+
+
+.button:hover {
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.15), 10, 0, 0, 4);
+    -fx-translate-y: -2;
+}
+
+
+.button:pressed {
+    -fx-translate-y: 0;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.05), 4, 0, 0, 2);
+}
+
+
+.button:disabled {
+    -fx-opacity: 0.5;
+    -fx-cursor: default;
+}
+
+
+
+.button-crear-cuenta {
+    -fx-background-color: linear-gradient(to bottom right, #6d5dfc, #5a4cf0);
+    -fx-text-fill: white;
+}
+
+.button-crear-cuenta:hover {
+    -fx-background-color: linear-gradient(to bottom right, #5a4cf0, #4a3ce0);
+}
+
+
+.button-operaciones {
+     -fx-background-color: linear-gradient(to bottom right, #43bccd, #32acbd);
+     -fx-text-fill: white;
+}
+
+
+.button-operaciones:hover {
+    -fx-background-color: linear-gradient(to bottom right, #32acbd, #219cad);
+
+}
+
+.button-transfer {
+    -fx-background-color: linear-gradient(to bottom right, #2ecc71, #1abc61);
+    -fx-text-fill: white;
+}
+
+.button-transfer:hover {
+    -fx-background-color: linear-gradient(to bottom right, #1abc61, #0aac51);
+}
+
+
+.button-historial {
+    -fx-background-color: linear-gradient(to bottom right, #ff9f43, #ff8f33);
+    -fx-text-fill: white;
+}
+
+
+.button-historial:hover {
+    -fx-background-color: linear-gradient(to bottom right, #ff8f33, #ef7f23);
+}
+
+.button-exit {
+    -fx-background-color: linear-gradient(to bottom right, #ff6b8b, #ff5b7b);
+    -fx-text-fill: white;
+}
+
+.button-exit:hover {
+    -fx-background-color: linear-gradient(to bottom right, #ff5b7b, #ef4b6b);
+}
+
+
+
+
+
+
+.pane-top {
+
+    -fx-background-color: linear-gradient(to bottom right, #2d3047, #1a1c2d);
+    -fx-border-color: #3a3c5d;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.3), 20, 0, 0, 10);
+}
+
+.pane-top .label {
+    -fx-font-family: 'Inter', 'Segoe UI', sans-serif;
+    -fx-text-fill : #ffff;
+    -fx-font-weight: 700;
+}
+
+.pane-top .label-title {
+    -fx-font-size : 24px;
+
+}
+
+
+
+
+.pane-mid {
+    -fx-background-color: linear-gradient(to bottom right, #2d3047, #1a1c2d);
+    -fx-border-color: #3a3c5d;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.3), 20, 0, 0, 10);
+}
+
+.table-view {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-color: #e0e0e0;
+    -fx-border-width: 1.5;
+    -fx-effect: dropshadow(three-pass-box, rgba(109, 93, 252, 0.05), 10, 0, 0, 3);
+    -fx-padding: 2;
+    -fx-font-family: 'Inter', 'Segoe UI', sans-serif;
+}
+
+/* Eliminar el fondo por defecto */
+.table-view .column-header-background {
+    -fx-background-color: transparent;
+    -fx-background-radius: 10 10 0 0;
+    -fx-padding: 0;
+}
+
+/* ============================================
+   ESTILOS PARA LOS ENCABEZADOS DE COLUMNAS
+   ============================================ */
+.table-view .column-header {
+    -fx-background-color: linear-gradient(to bottom, #ffffff, #f5f7fa);
+    -fx-border-color: #e0e0e0;
+    -fx-border-width: 0 1 1 0;
+    -fx-padding: 12 15;
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #2d3047;
+    -fx-alignment: center-left;
+}
+.table-view .column-header:hover {
+    -fx-background-color: linear-gradient(to bottom, #f8f9fa, #eef2f7);
+}
+
+.table-view .column-header:focused {
+    -fx-background-color: linear-gradient(to bottom, #6d5dfc, #5a4cf0);
+    -fx-text-fill: white;
+}
+
+/* Separadores entre encabezados */
+.table-view .column-header .label {
+    -fx-text-fill: #2d3047;
+    -fx-padding: 0 5 0 0;
+}
